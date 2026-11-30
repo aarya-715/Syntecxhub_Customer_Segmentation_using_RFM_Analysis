@@ -39,3 +39,5 @@ Project Objectives
 Conclusion
 This project helped me strengthen my understanding of customer analytics and segmentation. It also gave me practical exposure to Power BI data modelling, DAX, relationship management, and data visualization.
 It was a valuable learning experience in understanding how customer data can be transformed into meaningful insights to support business analysis and decision-making.
+
+ 
